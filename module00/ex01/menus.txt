@@ -1,0 +1,135 @@
+========================================================================
+FIVE-DAY DINNER PLAN & SHOPPING GUIDE (module00/ex01/menus.txt)
+========================================================================
+
+------------------------------------------------------------------------
+1. FRIDGE INVENTORY
+------------------------------------------------------------------------
+
+Confirmed Items:
+- Skyr yogurt (large white tub, top shelf left)
+- St Môret cream cheese / fresh cheese spread (white oval tub, top shelf)
+- Activia yogurt (small green cup, lower shelf left)
+- Lactel Lait milk carton (blue and white carton, middle door shelf)
+- Alpro Amande almond milk carton (bottom door shelf right)
+- Leafy greens / lettuce (clear plastic container, top shelf)
+- Cherry tomatoes (clear plastic container, second shelf right)
+- Mixed salad greens (large clear container, third shelf left)
+- Shredded/grated carrots (clear container, third shelf center)
+- Cherry tomatoes and mixed salad vegetables (large clear container, third shelf right)
+- Whole carrots (bottom left crisper drawer)
+- Red bell pepper (bottom left crisper drawer)
+- Strawberries (clear plastic punnet, top shelf)
+- Oranges / clementines (bottom right crisper drawer)
+- Eggs (4 brown eggs in the top door rack)
+- Rolled deli meat / ham (clear container, second shelf left)
+- Prepared pasta/grain salad (round clear bowl, lower shelf)
+- Yellow mustard (yellow squeeze bottle, second door shelf)
+- Heinz Tomato Ketchup (red squeeze bottle, second door shelf)
+- Mayonnaise (glass jar with white lid, second door shelf)
+- Pressade Orange Juice (green carton, middle door shelf)
+- Coca-Cola (plastic bottle with red cap, middle door shelf)
+- Evian still mineral water (plastic bottle, bottom door shelf left)
+- S.Pellegrino sparkling mineral water (green glass bottle, bottom door shelf)
+
+Uncertain Items (Excluded Due to Unclear Identity or Unverified Allergens):
+- Blue yogurt cup (partially hidden behind Skyr, top shelf left)
+- Small white round tub (to the left of St Môret, top shelf)
+- Small dairy/dessert cups (to the left behind Activia, lower shelf)
+- White plastic milk/dairy bottle with a green cap (bottom door shelf)
+- Green bell pepper or zucchini (partially visible behind the red pepper, bottom left crisper drawer)
+- Red grapes or berries (clear square container, fourth shelf left)
+- Diced pineapple or mango chunks (small clear container, fourth shelf)
+- Apples and/or pears (yellow-green fruits in the bottom right crisper drawer)
+- Packaged sliced deli meat or cheese (above the rolled deli meat, second shelf left)
+- Packaged sandwiches / baguettes (two wrapped items, second shelf center)
+- Pre-packaged dark tray (below the sandwiches, second shelf center)
+- Round tubs of prepared dips, salads, or spreads (red and clear containers, lower shelf)
+- Dark jam or preserve (glass jar, top door shelf)
+- Fruit jam / spread (glass jar with yellow/red label, top door shelf)
+- Nut butter or tahini (tall jar with beige contents, top door shelf)
+- Green pesto or herb spread (jar on far right, top door shelf)
+- Pickled vegetables or sun-dried tomatoes (jar on far left, second door shelf)
+- Green herb salad dressing (bottle with green cap, second door shelf)
+- Dark barbecue or steak sauce (bottle on far right, second door shelf)
+- Yellow condiment / mustard jar (top shelf right)
+- Creamy spread / mayonnaise jar (top shelf center-left)
+- Creamy herb sauce / tartar sauce jar (second shelf far left)
+- 4 bottles of wine (lying horizontally on the wine rack, fourth shelf)
+- Bottled orange juice (clear bottle with green cap, middle door shelf)
+- Wrapped cylindrical items / bottles (lying flat in the bottom-most full-width drawer)
+- White cylindrical container (far bottom right of the door shelf)
+
+------------------------------------------------------------------------
+2. FIVE-DAY DINNER PLAN
+------------------------------------------------------------------------
+
+| Day | Dish | People | Fridge items used | Preparation time |
+|---|---|---|---|---|
+| Day 1 | Ham & St Môret Cream Cheese Pasta with Cherry Tomatoes | 4 | Rolled deli meat/ham, St Môret cream cheese, cherry tomatoes, shredded carrots | 20 mins |
+| Day 2 | 8-Egg Veggie & Cheese Omelettes with Crisp Green Salad | 4 | Eggs (4 from fridge + 4 purchased = 8 eggs total), red bell pepper, leafy greens / mixed salad greens, cherry tomatoes, shredded carrots | 20 mins |
+| Day 3 (Guest: Sam) | Pan-Seared Chicken Breast with Skillet-Cooked Carrots & Rice | 5 | Whole carrots, cherry tomatoes, mixed salad greens | 25 mins |
+| Day 4 | Skillet Cheese & Red Bell Pepper Quesadillas with Green Salad | 4 | Red bell pepper, leafy greens / lettuce, cherry tomatoes (plus optional leftover rolled deli meat/ham if available quantity is sufficient) | 15 mins |
+| Day 5 | Creamy Skyr & Herb Chicken Wraps with Veggie Sticks | 4 | Skyr yogurt, whole carrots, red bell pepper, mixed salad greens | 25 mins |
+
+------------------------------------------------------------------------
+3. MEAL NOTES, TIMING & UNVERIFIED ASSUMPTIONS
+------------------------------------------------------------------------
+
+- Day 1 (20 mins — 4 people): Pasta boils in ~10–12 minutes while cherry tomatoes and rolled deli meat/ham are sliced. Stirring in St Môret cream cheese, shredded carrots, and rolled deli meat/ham requires no extra cooking time.
+  *Assumption:* Because the exact weight of the rolled deli meat/ham container cannot be verified from the fridge image, it is assumed to be sufficient for Day 1; if leftover ham remains afterward, it may optionally be added to Day 4.
+
+- Day 2 (20 mins — 4 people): Four people (2 adults, 2 children) require 8 eggs total. Using the 4 eggs confirmed in the fridge plus 4 purchased eggs from a 6-egg carton provides the 8 eggs needed (with 2 eggs spare). Cooking two 4-egg omelettes with diced red bell pepper and shredded cheese takes ~12 minutes while tossing the salad of leafy greens / mixed salad greens, cherry tomatoes, and shredded carrots.
+
+- Day 3 (25 mins — 5 people, Guest: Sam): Slicing 750g of boneless chicken breast into thin cutlets/strips allows pan-searing in ~8–10 minutes. Thinly slicing whole carrots into coins or matchsticks and cooking them in a skillet with olive oil, garlic, and a splash of water takes ~12–15 minutes—keeping total preparation and cooking comfortably within the 30-minute limit. Rice cooks concurrently (~15–18 minutes), served with a side salad of mixed salad greens and cherry tomatoes.
+
+- Day 4 (15 mins — 4 people): The two wrapped baguettes/sandwiches on the second shelf are excluded because their contents are unconfirmed. Instead, Day 4 features skillet cheese and red bell pepper quesadillas made with flour tortillas, shredded cheese, and diced red bell pepper, served with a side salad of leafy greens / lettuce and cherry tomatoes. Leftover rolled deli meat/ham is included only as an optional addition if enough remains after Day 1.
+
+- Day 5 (25 mins — 4 people): Requires 550g of boneless chicken breast for 4 people (2 adults, 2 children). Combined with Day 3's 750g, total chicken needed is 1.30 kg; purchasing 1.40 kg covers both meals with a small buffer. Diced chicken cooks in ~8–10 minutes while whole carrots and red bell pepper are sliced into veggie sticks and Skyr yogurt is mixed with fresh lemon juice and herbs to dress the chicken and mixed salad greens in flour tortillas.
+
+- General Quantity & Pantry Assumptions: Exact weights and volumes of fridge containers (such as St Môret cream cheese, rolled deli meat/ham, and fresh produce) cannot be verified from the image alone and are assumed to be standard household portions. Basic pantry staples (olive oil, salt, black pepper, garlic, herbs) are included in the shopping list in case they are not already available at home.
+
+------------------------------------------------------------------------
+4. ADDITIONAL SHOPPING LIST (GROUPED BY SUPERMARKET AISLE)
+------------------------------------------------------------------------
+
+Assumptions (Exchange Rate & Pricing):
+- Assumed Exchange Rate: €1 = 0.77 JOD (maximum €60.00 budget = 46.20 JOD).
+- All item prices listed below are estimated retail price assumptions in JOD.
+
+1. Meat & Poultry
+- Boneless, skinless chicken breasts (1.40 kg total — 750g for Day 3 for 5 people, 550g for Day 5 for 4 people, 100g buffer): 7.00 JOD (estimated)
+
+2. Dairy & Eggs
+- Carton of 6 eggs (provides the 4 additional eggs needed alongside the 4 fridge eggs to make 8 eggs total for Day 2, plus 2 extra): 1.10 JOD (estimated)
+- Mild shredded mozzarella or cheddar cheese (400g pack — ~200g for Day 2 omelettes, ~200g for Day 4 quesadillas): 3.40 JOD (estimated)
+
+3. Bakery & Grains
+- Dry pasta — penne or fusilli (500g pack — for Day 1): 1.00 JOD (estimated)
+- White or basmati rice (1 kg bag — ~450g dry rice needed for Day 3 for 5 people): 1.40 JOD (estimated)
+- Flour tortillas (1 pack of 10–12 large tortillas — 4–5 for Day 4 quesadillas, 4–6 for Day 5 wraps): 1.85 JOD (estimated)
+
+4. Produce
+- Fresh lemons (2 whole — for Day 3 salad dressing and Day 5 Skyr sauce): 0.40 JOD (estimated)
+- Garlic (1 bulb) & fresh parsley or chives (1 bunch): 0.75 JOD (estimated)
+
+5. Pantry & Condiments
+- Olive oil (small 250ml bottle — for cooking & Day 3 dressing): 2.75 JOD (estimated)
+- Salt & black pepper (pantry staples): 1.00 JOD (estimated)
+
+------------------------------------------------------------------------
+5. ESTIMATED TOTAL SHOPPING COST
+------------------------------------------------------------------------
+
+- Estimated Total Cost (Assumption): 20.65 JOD (approx. €26.82 at the assumed rate of €1 = 0.77 JOD)
+- Remaining Budget Buffer: 25.55 JOD below the 46.20 JOD (€60.00) limit
+
+------------------------------------------------------------------------
+6. DAY 3 ALLERGY-SAFETY PRECAUTIONS (SAM'S NUT ALLERGY)
+------------------------------------------------------------------------
+
+- Excluded Fridge Items: Alpro Amande (almond milk) and all uncertain jars, dressings, sauces, and pre-prepared containers (such as the beige jar, green jar, bottled dressings, and deli tubs) are excluded from Day 3.
+- Check Product Ingredients & Allergen Warnings: Read labels on packaged items (such as chicken breast, rice, olive oil, seasonings, and any packaged greens) to check ingredient lists and precautionary allergen statements (such as "may contain" or shared-facility warnings) before cooking. Do not assume loose produce has a verified allergen-free storage history at the store, and note that rinsing or washing produce does not guarantee the removal of nut proteins or allergens.
+- Confirm Sam's Specific Requirements: Ask Sam directly about their exact allergen triggers, sensitivity to trace cross-contact or shared-equipment warnings, and any emergency medication needs before preparing the meal.
+- Clean Preparation Surfaces & Utensils: Thoroughly wash and clean countertops, cutting boards, knives, pans, and cooking utensils before preparing Day 3 food, especially given that nut-containing and unverified items are kept in the household fridge.
+- Avoid Shared Condiments or Utensils: Do not use shared condiments, open jars, or serving utensils that may have contacted other foods or nut products, and keep Sam's portion separate during plating and serving.

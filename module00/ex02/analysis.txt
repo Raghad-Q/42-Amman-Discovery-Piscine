@@ -1,0 +1,43 @@
+1. NOTICE PERIOD IN THE LEASE
+- Notice period stated in the lease: THREE (3) MONTHS for notice given by the tenant.
+- Relevant lease clause (Section VI, Article 6.1 - Notice given by the tenant):
+  "The tenant may end the agreement at any time, subject to a notice period of THREE (3) MONTHS.
+  Notice must be given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or delivered by hand against a signed receipt."
+
+2. REDUCED NOTICE PERIOD
+- Eligibility: YES, the tenant is eligible for a reduced notice period of ONE (1) MONTH.
+- Reason based on tenant's circumstances and the Housing Code:
+  The rented flat is located at "27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta" (Lease Section II). Under the Appendix to Book II, Title I of the Housing Code ("High-demand rental areas (list in force)"), "Light City (Ursa Minor Beta)" is explicitly listed as a high-demand rental area. Under Article L-213, 1°, the notice period is reduced to one month when "the home is located in a high-demand rental area, as listed in the appendix to this title."
+  Note on moving to Magrathea: Moving to Magrathea is not one of the grounds listed in Article L-213 (which covers high-demand rental area in 1°; first job, employer relocation, job loss, or finding a new job after losing one in 2°; doctor-certified state of health in 3°; and galactic solidarity allowance in 4°), and the Appendix explicitly notes that Magrathea is not on the high-demand rental areas list. However, eligibility is established because the current home is in Light City (Ursa Minor Beta), which is on the high-demand rental area list. (Whether the tenant also qualifies under any other sub-paragraph of Article L-213, such as employer relocation under 2°, is not established from the provided documents.)
+- Applicable article(s):
+  - Article L-210 (provisions of Book II, Title I are mandatory; no contract may depart from them to the detriment of the tenant, overriding the three-month period in Lease Article 6.1 where a reduced notice applies).
+  - Article L-212 (tenant may give notice at any time; three-month notice applies except in cases provided for in Article L-213).
+  - Article L-213, 1° and final paragraph (reduces notice to one month where the home is in a high-demand rental area listed in the appendix; requires stating the reason in the notice letter and providing proof when sending the letter, otherwise the three-month notice period applies).
+  - Appendix — High-demand rental areas (list in force) (lists "Light City (Ursa Minor Beta)").
+- Evidence or supporting documents required:
+  Under Article L-213, a tenant who claims a reduced notice period must state the reason in their notice letter and provide proof of it when sending the letter; otherwise, the three-month notice period applies. However, the Housing Code does not specify the exact document required to prove that the home is located in a high-demand rental area under Article L-213, 1° (nor does the lease specify a particular document). Because no specific supporting document is defined by the Housing Code or included in the attached files, the tenant should attach proof of the flat's address in Light City (Ursa Minor Beta) along with reference to the Housing Code Appendix listing Light City (Ursa Minor Beta).
+
+3. EARLIEST DEPARTURE
+- Letter sent: 8 December 2026.
+- Estimated delivery time to the landlord: ESTIMATE ONLY — Neither the lease nor the Housing Code states how long delivery takes between Light City (Ursa Minor Beta) and Vogsphere Lettings at Office 4812-B, Administrative Tower no. 9, Vogsphere. As a practical estimate only (not a fact established by the documents), recorded delivery with acknowledgement of receipt is assumed to take 3 calendar days, resulting in an estimated receipt date of 11 December 2026.
+- Earliest possible departure date:
+  Under Article L-214, the notice period starts on the day the landlord RECEIVES the notice letter. Based on the estimated receipt date of 11 December 2026 and the one-month reduced notice period under Article L-213, 1°, the estimated earliest possible departure date is 11 January 2027. (Because the 3-day delivery duration is an estimate, the exact departure date depends on the actual date of receipt confirmed on the acknowledgement of receipt.)
+- Compatibility with moving to Magrathea in five weeks:
+  Five weeks from 8 December 2026 is approximately 12 January 2027 (35 days). An estimated earliest departure date of 11 January 2027 (under Articles L-213, 1° and L-214, assuming the 3-day delivery estimate holds) is compatible with moving to Magrathea in five weeks, provided the landlord receives the notice on or before 11 December 2026 and the reason and proof required by Article L-213 are provided when sending the letter. If delivery takes longer, the one-month notice period shifts accordingly under Article L-214; if the reason or proof is omitted, Article L-213 states that the three-month notice period applies instead.
+- Rent obligations during the notice period:
+  Under Article L-215, the tenant only owes rent and charges for the duration of the notice period, unless the home is occupied before the end of the notice period by a new tenant, with the landlord's agreement. (Under Lease Section IV, monthly rent excluding charges is €1,890.00 and service charges advance is €160.00, totaling €2,050.00 per month, payable in advance on the 5th of each month; exact pro-rated calculation rules are not specified in the attached extracts.)
+- Relevant Housing Code articles:
+  Article L-213 (1° and final paragraph), Article L-214, and Article L-215 (as well as Article L-212).
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article or clause reference) | What the clause says | Housing Code article that forbids it |
+|---|---|---|
+| Section IV, Article 4.1 - Method of payment | "The tenant agrees to pay the rent exclusively by direct debit from their bank account..." | Article L-220, a) (any clause is deemed unwritten if it requires the tenant to pay the rent by direct debit) |
+| Section IV, Article 4.2 - Late payment | "Any late payment will automatically incur a penalty equal to 10% of the rent, per week of delay." | Article L-220, b) (any clause is deemed unwritten if it provides for penalties or fines for late payment of rent or charges) |
+| Section VII, Article 7.5 - Pets | "Keeping any pet whatsoever in the home is strictly forbidden." | Article L-220, c) (any clause is deemed unwritten if it forbids the tenant from keeping a pet, except for species classified as dangerous, in particular the Ravenous Bugblatter Beast of Traal) |
+| Section VII, Article 7.3 - Insurance | "The tenant must insure the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings." | Article L-220, d) (any clause is deemed unwritten if it requires the tenant to take out insurance with an insurer chosen by the landlord) |
+
+Note on Article L-220, e) and other lease clauses:
+- Article L-220, e) renders unwritten any clause that "makes the tenant pay for drawing up the inventory of fixtures, when it is carried out by the landlord." Lease Section VIII (INVENTORY OF FIXTURES) states that an inventory will be drawn up jointly when the tenant moves in and moves out and does not require the tenant to pay for it when carried out by the landlord.
+- Under Article L-210, all provisions of Book II, Title I are mandatory and no contract may depart from them to the detriment of the tenant (which overrides the three-month notice period in Lease Article 6.1 where the tenant validly claims a reduced notice period under Article L-213).
