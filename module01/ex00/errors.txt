@@ -1,0 +1,32 @@
+MISTAKE 1 – Young Traveller Grant
+
+- What the AI says:
+  The AI says that all private-sector employees under 35 can apply for the Young Traveller Grant.
+
+- What the portal says (2):
+  The official portal states that "the grant is available to young people under 30 who are in an apprenticeship or vocational training. They must also be enrolled in a training center or have an ongoing apprenticeship contract, and rent a home near the training location or host company."
+
+- How I found out:
+  I checked Section 2 of the official portal and compared its eligibility conditions with the AI answer. I found that the AI gave the wrong age limit and described the grant as available to all private-sector employees. The portal clearly requires specific training conditions.
+
+MISTAKE 2 – Large Family Bonus
+
+- What the AI says:
+  The AI says that families with two dependent children can claim the Large Family Bonus.
+
+- What the portal says (3):
+  The official portal states that "the bonus is for families with at least 3 dependent children, and the youngest child must be less than 2 years old or expected. The benefit is also subject to income conditions."
+
+- How I found out:
+  I opened Section 3 of the official portal and checked the number of dependent children required. The portal says at least 3 children, not 2 as mentioned in the AI answer. Therefore, the AI gave incorrect eligibility information.
+
+MISTAKE 3 – Family Mobility Tax Credit
+
+- What the AI says:
+  The AI says that families moving for work can receive a Family Mobility tax credit equal to 25% of their moving costs, up to €2,000.
+
+- What the portal says:
+  I could not find this tax credit anywhere in the official portal. Section 5 describes the Moving Costs Deduction, which allows employees to deduct actual moving expenses instead of the standard 10% allowance, if they meet the conditions. At the end of the page, the portal states: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+
+- How I found out:
+  I checked the benefits listed on the official portal, including the tax section in Section 5. I found the Moving Costs Deduction, but there was no Family Mobility tax credit or any information about a 25% refund or a €2,000 limit. This means the AI included a benefit that does not exist in the official source.
