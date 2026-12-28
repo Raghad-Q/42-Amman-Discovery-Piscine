@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>AI‑Powered Study Aids: A Shortcut or a Soft‑Landing for Critical Thought?</p>
+            <br>
+            <p>University students are turning to artificial‑intelligence tools to explain tough concepts, condense lengthy readings, and keep assignments in order. Some professors applaud the technology as a learning assistant, while others warn it could erode the very critical‑thinking muscles higher education is meant to sharpen.</p>
+            <br>
+            <p>The promise is clear: an AI can break down a dense theory in minutes, generate a concise summary of a journal article, or suggest a logical outline for a research paper. For students juggling multiple courses and part‑time jobs, the efficiency gain feels almost essential. Yet the speed of those answers often bypasses the struggle that traditionally forces a learner to grapple with ambiguity and develop persistence.</p>
+            <br>
+            <p>In classrooms where AI is embraced, instructors report higher engagement with material that would otherwise be shelved as incomprehensible. They argue that the technology frees students to focus on analysis rather than rote comprehension. Critics counter that reliance on instant explanations may short‑circuit the iterative process of questioning, testing, and revising ideas—skills that survive beyond the campus.</p>
+            <br>
+            <p>The debate is not merely academic. If AI becomes the default “study partner,” students who lack access to high‑quality tools could fall behind, while those who over‑depend on them may graduate with a polished portfolio but a shallow analytical foundation. The long‑term implications for the workforce, civic discourse, and personal agency remain uncertain, prompting educators to ask whether they are shaping smarter learners or merely more efficient users of a black‑box.</p>
+            <br>
+            <p>“Honestly, I love that I can get a quick rundown of a philosophy text at 2 a.m., but I sometimes wonder if I’m skipping the part where I actually wrestle with the ideas,” says an illustrative university student.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>AI Tutors: Because Humans Were Getting Too Good at Thinking</p>
+            <br>
+            <p>University students are increasingly turning to artificial‑intelligence tools for a little extra academic muscle. The same software that can break down a quantum‑physics lecture, condense a semester‑long reading list, and keep a to‑do list tidy is now a staple of campus life.</p>
+            <br>
+            <p>Proponents among faculty applaud the technology as a “learning assistant,” a polite way of saying it does the heavy lifting while students watch. In their view, AI can demystify difficult concepts and free up lecture time for, well, something else.</p>
+            <br>
+            <p>Detractors, however, warn that reliance on these digital aides may erode the very critical‑thinking skills higher education purports to nurture. They argue that a generation accustomed to instant explanations might never learn to wrestle with ambiguity on its own.</p>
+            <br>
+            <p>The debate has settled into a polite stalemate: is AI merely sharpening the tools of study, or is it silently reshaping the learning process in ways we have yet to map? No consensus has emerged, and the campus coffee shops remain the primary arena for the argument.</p>
+            <br>
+            <p>“Honestly, I just paste the AI summary into my paper and call it a day; it’s like having a study buddy who never sleeps,” says an illustrative fictional university student.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
